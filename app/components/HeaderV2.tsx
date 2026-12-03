@@ -156,7 +156,7 @@ export default function HeaderV2() {
                     width={1526}
                     height={533}
                     sizes="320px"
-                    className="h-10 md:h-12 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
+                    className="h-10 md:h-12 w-auto object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
@@ -173,7 +173,7 @@ export default function HeaderV2() {
                     height={365}
                     unoptimized
                     sizes="112px"
-                    className="h-10 md:h-12 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
+                    className="h-10 md:h-12 w-auto object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
@@ -279,7 +279,7 @@ export default function HeaderV2() {
               width={1526}
               height={533}
               sizes="320px"
-              className="h-10 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
+              className="h-10 w-auto object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
             <div className={`h-10 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
@@ -290,7 +290,7 @@ export default function HeaderV2() {
               height={365}
               unoptimized
               sizes="320px"
-              className="h-10 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
+              className="h-10 w-auto object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
           </div>
