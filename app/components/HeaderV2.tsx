@@ -156,7 +156,7 @@ export default function HeaderV2() {
                     width={120}
                     height={50}
                     sizes="320px"
-                    className="h-8 md:h-9 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
+                    className="h-8 md:h-9 w-auto object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
@@ -172,7 +172,7 @@ export default function HeaderV2() {
                     width={140}
                     height={50}
                     sizes="112px"
-                    className="h-8 md:h-9 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
+                    className="h-8 md:h-9 w-auto object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
@@ -278,7 +278,7 @@ export default function HeaderV2() {
               width={100}
               height={40}
               sizes="320px"
-              className="h-8 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
+              className="h-8 w-auto object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
             <div className={`h-8 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
@@ -288,7 +288,7 @@ export default function HeaderV2() {
               width={110}
               height={45}
               sizes="320px"
-              className="h-8 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
+              className="h-8 w-auto object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
           </div>
