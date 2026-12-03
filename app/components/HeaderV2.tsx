@@ -136,7 +136,7 @@ export default function HeaderV2() {
               >
                 <Image
                   src="/logo-5.png"
-                  alt="Lacosta Consórcios | parceiro oficial Servopa e Rodobens"
+                  alt="Lacosta Consórcios | Parceiro autorizado Consórcio Servopa e Rodobens"
                   width={163}
                   height={48}
                   sizes="(max-width: 768px) 160px, 200px"

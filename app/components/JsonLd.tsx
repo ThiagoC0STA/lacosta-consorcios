@@ -39,7 +39,7 @@ export default function JsonLd() {
       height: 48,
     },
     description:
-      "Parceiros oficiais Servopa e Rodobens. Assessoria especializada em consórcio de imóvel, veículo e investimento em todo o Brasil. 100% sem juros. +25 anos de mercado. Sede em Curitiba, PR.",
+      "Parceiro autorizado Consórcio Servopa e Rodobens. Assessoria especializada em consórcio de imóvel, veículo e investimento em todo o Brasil. 100% sem juros. +25 anos de mercado. Sede em Curitiba, PR.",
     address: companyAddress,
     areaServed: areaServedBrazil,
     contactPoint: {
@@ -160,7 +160,7 @@ export default function JsonLd() {
     url: SITE_URL,
     name: SITE_NAME,
     description:
-      "Consórcio Servopa e Rodobens em todo o Brasil. Parceiros oficiais Lacosta. Imóvel, veículo, investimento e mais. 100% sem juros. Simule grátis.",
+      "Lacosta Consórcios, Parceiro autorizado Consórcio Servopa e Rodobens, em todo o Brasil. Imóvel, veículo, investimento e mais. 100% sem juros. Simule grátis.",
     publisher: {
       "@id": `${SITE_URL}/#organization`,
     },

@@ -73,7 +73,7 @@ export default function PartnersSectionV2() {
                 </span>
               </div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white leading-[1.15] mb-4 sm:mb-5">
-                Parceiros oficiais Servopa e Rodobens
+                Parceiro autorizado Consórcio Servopa e Rodobens
               </h2>
               <p className="text-neutral-400 text-sm md:text-base leading-relaxed mb-8 max-w-sm">
                 A Lacosta Consórcios trabalha exclusivamente com as administradoras Servopa e Rodobens, líderes do mercado de consórcios no Brasil há mais de 25 anos.

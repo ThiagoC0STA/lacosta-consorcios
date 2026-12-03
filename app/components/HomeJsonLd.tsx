@@ -6,7 +6,7 @@ export default function HomeJsonLd() {
     "@type": "WebPage",
     "@id": `${SITE_URL}/#webpage`,
     url: SITE_URL,
-    name: "Consórcio Servopa e Rodobens | Simule Grátis Sem Juros - Lacosta",
+    name: "Lacosta Consórcios | Parceiro autorizado Consórcio Servopa e Rodobens",
     description:
       "Simule seu consórcio Servopa e Rodobens 100% sem juros. Imóvel, veículo, investimento e mais em todo o Brasil. +25 anos de mercado, +5.000 clientes satisfeitos.",
     isPartOf: { "@id": `${SITE_URL}/#website` },

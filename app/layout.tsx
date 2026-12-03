@@ -25,7 +25,7 @@ const inter = Inter({
 });
 
 const defaultTitle =
-  "Consórcio Servopa e Rodobens | Simule Grátis Sem Juros - Lacosta";
+  "Lacosta Consórcios | Parceiro autorizado Consórcio Servopa e Rodobens";
 const defaultDescription =
   "Simule seu consórcio Servopa e Rodobens 100% sem juros. Imóvel, veículo, investimento e mais em todo o Brasil. +25 anos de mercado, +5.000 clientes satisfeitos. Assessoria especializada Lacosta.";
 
@@ -59,9 +59,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     url: SITE_URL,
-    title: "Consórcio Servopa e Rodobens | Sem Juros - Lacosta Consórcios",
+    title: "Lacosta Consórcios | Parceiro autorizado Consórcio Servopa e Rodobens",
     description:
-      "Consórcio 100% sem juros com parceiros oficiais Servopa e Rodobens. Imóvel, veículo, investimento e mais. Simule grátis e economize milhares de reais.",
+      "Consórcio 100% sem juros com a Lacosta, Parceiro autorizado Consórcio Servopa e Rodobens. Imóvel, veículo, investimento e mais. Simule grátis e economize milhares de reais.",
     siteName: "Lacosta Consórcios",
     images: [
       {
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Consórcio Servopa e Rodobens | Sem Juros - Lacosta Consórcios",
+    title: "Lacosta Consórcios | Parceiro autorizado Consórcio Servopa e Rodobens",
     description:
       "Consórcio 100% sem juros. Imóvel, veículo, investimento e mais. +25 anos, +5.000 clientes. Simule grátis!",
     images: [`${SITE_URL}/lacosta-card-og.jpg`],

@@ -76,7 +76,7 @@ export function generateCategoryOG(params: OGParams) {
             }}
           >
             <span style={{ fontSize: 14, color: accentLight, fontWeight: 600 }}>
-              Parceiros Servopa & Rodobens
+              Parceiro autorizado Consórcio Servopa & Rodobens
             </span>
           </div>
         </div>
