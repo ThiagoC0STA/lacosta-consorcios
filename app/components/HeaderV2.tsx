@@ -140,11 +140,11 @@ export default function HeaderV2() {
                   height={310}
                   unoptimized
                   priority
-                  className="h-10 md:h-12 w-auto object-contain"
+                  className="h-12 md:h-14 w-auto object-contain"
                 />
               </Link>
               <div className="hidden md:flex md:items-center md:gap-4 lg:gap-6">
-                <div className={`h-10 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
+                <div className={`h-12 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
                 <Link
                   href="/"
                   className="transition-opacity hover:opacity-80"
@@ -156,11 +156,11 @@ export default function HeaderV2() {
                     width={120}
                     height={50}
                     sizes="320px"
-                    className="h-8 md:h-9 w-auto object-contain transition-opacity duration-500 ease-out"
+                    className="h-10 md:h-12 w-auto object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
-                <div className={`h-8 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
+                <div className={`h-10 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
                 <Link
                   href="/"
                   className="transition-opacity hover:opacity-80"
@@ -172,7 +172,7 @@ export default function HeaderV2() {
                     width={140}
                     height={50}
                     sizes="112px"
-                    className="h-8 md:h-9 w-auto object-contain transition-opacity duration-500 ease-out"
+                    className="h-10 md:h-12 w-auto object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
@@ -278,17 +278,17 @@ export default function HeaderV2() {
               width={100}
               height={40}
               sizes="320px"
-              className="h-8 w-auto object-contain transition-opacity duration-500 ease-out"
+              className="h-10 w-auto object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
-            <div className={`h-8 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
+            <div className={`h-10 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
             <Image
               src="/rodobensv2.png"
               alt="Rodobens Consórcios"
               width={110}
               height={45}
               sizes="320px"
-              className="h-8 w-auto object-contain transition-opacity duration-500 ease-out"
+              className="h-10 w-auto object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
           </div>
