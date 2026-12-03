@@ -23,7 +23,7 @@ const PARTNERS = [
   },
   {
     name: "Rodobens",
-    logo: "/rodobensv2.png",
+    logo: "/rodobens-parceiro.svg",
     badge: "Representante autorizado",
     msg: "Olá! Vim pelo site e tenho interesse em consórcios da Rodobens.",
     accent: "bg-[#14797C]",
@@ -148,6 +148,7 @@ export default function PartnersSectionV2() {
                       <div className="shrink-0 w-20 sm:w-28 h-10 sm:h-12 flex items-center justify-center bg-white rounded-lg sm:rounded-xl p-2 sm:p-2.5 shadow-sm border border-neutral-100">
                         <Image
                           src={p.logo}
+                          unoptimized={p.logo.endsWith(".svg")}
                           alt={`Logo ${p.name} | ${p.badge} Lacosta Consórcios`}
                           width={112}
                           height={48}

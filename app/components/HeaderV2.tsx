@@ -167,12 +167,13 @@ export default function HeaderV2() {
                   title="Rodobens Consórcios"
                 >
                   <Image
-                    src="/rodobensv2.png"
+                    src="/rodobens-parceiro.svg"
                     alt="Rodobens Consórcios"
-                    width={140}
-                    height={50}
+                    width={1344}
+                    height={365}
+                    unoptimized
                     sizes="112px"
-                    className="h-10 md:h-12 w-auto object-contain transition-opacity duration-500 ease-out"
+                    className="h-10 md:h-12 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
@@ -283,12 +284,13 @@ export default function HeaderV2() {
             />
             <div className={`h-10 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
             <Image
-              src="/rodobensv2.png"
+              src="/rodobens-parceiro.svg"
               alt="Rodobens Consórcios"
-              width={110}
-              height={45}
+              width={1344}
+              height={365}
+              unoptimized
               sizes="320px"
-              className="h-10 w-auto object-contain transition-opacity duration-500 ease-out"
+              className="h-10 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
           </div>
@@ -334,10 +336,11 @@ export default function HeaderV2() {
               />
               <div className="h-8 w-px bg-neutral-200" />
               <Image
-                src="/rodobensv2.png"
+                src="/rodobens-parceiro.svg"
                 alt="Rodobens Consórcios"
-                width={110}
-                height={45}
+                width={1344}
+                height={365}
+                unoptimized
                 sizes="320px"
                 className="h-8 w-auto object-contain"
                 quality={95}
