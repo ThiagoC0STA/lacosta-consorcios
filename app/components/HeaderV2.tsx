@@ -137,7 +137,7 @@ export default function HeaderV2() {
                   src="/lacosta-28-anos.svg"
                   alt="Lacosta Consórcios | Parceiro autorizado Consórcio Servopa e Rodobens"
                   width={866}
-                  height={270}
+                  height={310}
                   unoptimized
                   priority
                   className="h-10 md:h-12 w-auto object-contain"
@@ -313,7 +313,7 @@ export default function HeaderV2() {
         >
           <div className="flex h-full flex-col p-6">
             <div className="flex items-center justify-between">
-              <div className="rounded-lg bg-[#021d40] px-3 py-2"><Image src="/lacosta-28-anos.svg" alt="Lacosta Consórcios" width={866} height={270} unoptimized className="h-8 w-auto object-contain" /></div>
+              <div className="rounded-lg bg-[#021d40] px-3 py-2"><Image src="/lacosta-28-anos.svg" alt="Lacosta Consórcios" width={866} height={310} unoptimized className="h-8 w-auto object-contain" /></div>
               <button
                 className="flex h-10 w-10 items-center justify-center text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-700 rounded-full"
                 onClick={closeDrawer}
