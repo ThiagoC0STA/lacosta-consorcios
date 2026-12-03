@@ -18,7 +18,6 @@ const HEADER_BLUE_GRADIENT =
 
 const theme = {
   navColor: "text-white hover:text-white/80",
-  logoFilter: "brightness-0 invert",
   ctaClass: "bg-white text-[var(--primary-1)] hover:bg-white/90",
   menuButton: "text-white hover:bg-white/10",
   borderRow: "border-white/20 bg-transparent",
@@ -135,13 +134,13 @@ export default function HeaderV2() {
                 className="flex shrink-0 transition-transform hover:scale-[1.02] active:scale-[0.98]"
               >
                 <Image
-                  src="/logo-5.png"
+                  src="/lacosta-28-anos.svg"
                   alt="Lacosta Consórcios | Parceiro autorizado Consórcio Servopa e Rodobens"
-                  width={163}
-                  height={48}
-                  sizes="(max-width: 768px) 160px, 200px"
-                  quality={95}
-                  className={`h-10 md:h-12 w-auto transition-[filter] duration-500 ease-out object-contain ${theme.logoFilter}`}
+                  width={866}
+                  height={270}
+                  unoptimized
+                  priority
+                  className="h-10 md:h-12 w-auto object-contain"
                 />
               </Link>
               <div className="hidden md:flex md:items-center md:gap-4 lg:gap-6">
@@ -314,7 +313,7 @@ export default function HeaderV2() {
         >
           <div className="flex h-full flex-col p-6">
             <div className="flex items-center justify-between">
-              <Image src="/logo-5.png" alt="Lacosta Consórcios" width={120} height={36} sizes="160px" quality={95} className="h-10 w-auto object-contain" />
+              <div className="rounded-lg bg-[#021d40] px-3 py-2"><Image src="/lacosta-28-anos.svg" alt="Lacosta Consórcios" width={866} height={270} unoptimized className="h-8 w-auto object-contain" /></div>
               <button
                 className="flex h-10 w-10 items-center justify-center text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-700 rounded-full"
                 onClick={closeDrawer}
