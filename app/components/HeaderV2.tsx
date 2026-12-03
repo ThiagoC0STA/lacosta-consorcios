@@ -155,9 +155,9 @@ export default function HeaderV2() {
                     alt="Consórcio Servopa"
                     width={120}
                     height={50}
-                    sizes="96px"
+                    sizes="320px"
                     className="h-8 md:h-9 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
-                    quality={60}
+                    quality={95}
                   />
                 </Link>
                 <div className={`h-8 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
@@ -173,7 +173,7 @@ export default function HeaderV2() {
                     height={50}
                     sizes="112px"
                     className="h-8 md:h-9 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
-                    quality={60}
+                    quality={95}
                   />
                 </Link>
               </div>
@@ -277,9 +277,9 @@ export default function HeaderV2() {
               alt="Consórcio Servopa"
               width={100}
               height={40}
-              sizes="96px"
+              sizes="320px"
               className="h-8 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
-              quality={60}
+              quality={95}
             />
             <div className={`h-8 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
             <Image
@@ -287,9 +287,9 @@ export default function HeaderV2() {
               alt="Rodobens Consórcios"
               width={110}
               height={45}
-              sizes="96px"
+              sizes="320px"
               className="h-8 w-auto object-contain brightness-0 invert opacity-90 transition-[filter,opacity] duration-500 ease-out"
-              quality={60}
+              quality={95}
             />
           </div>
         </div>
@@ -328,9 +328,9 @@ export default function HeaderV2() {
                 alt="Consórcio Servopa"
                 width={100}
                 height={40}
-                sizes="96px"
+                sizes="320px"
                 className="h-8 w-auto object-contain"
-                quality={60}
+                quality={95}
               />
               <div className="h-8 w-px bg-neutral-200" />
               <Image
@@ -338,9 +338,9 @@ export default function HeaderV2() {
                 alt="Rodobens Consórcios"
                 width={110}
                 height={45}
-                sizes="96px"
+                sizes="320px"
                 className="h-8 w-auto object-contain"
-                quality={60}
+                quality={95}
               />
             </div>
             <nav aria-label="Menu mobile" className="mt-6 flex flex-1 flex-col gap-1">
