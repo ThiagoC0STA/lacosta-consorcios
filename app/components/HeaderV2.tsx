@@ -151,12 +151,12 @@ export default function HeaderV2() {
                   title="Consórcio Servopa"
                 >
                   <Image
-                    src="/consorcio-servopa0.png"
-                    alt="Consórcio Servopa"
-                    width={120}
-                    height={50}
+                    src="/servopa-parceiro-autorizado.png"
+                    alt="Consórcio Servopa Parceiro autorizado"
+                    width={1526}
+                    height={533}
                     sizes="320px"
-                    className="h-10 md:h-12 w-auto object-contain transition-opacity duration-500 ease-out"
+                    className="h-10 md:h-12 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
                     quality={95}
                   />
                 </Link>
@@ -273,12 +273,12 @@ export default function HeaderV2() {
         >
           <div className="flex items-center justify-between gap-4 px-12 py-2.5">
             <Image
-              src="/consorcio-servopa0.png"
-              alt="Consórcio Servopa"
-              width={100}
-              height={40}
+              src="/servopa-parceiro-autorizado.png"
+              alt="Consórcio Servopa Parceiro autorizado"
+              width={1526}
+              height={533}
               sizes="320px"
-              className="h-10 w-auto object-contain transition-opacity duration-500 ease-out"
+              className="h-10 w-auto rounded-md bg-white px-2 py-1 object-contain transition-opacity duration-500 ease-out"
               quality={95}
             />
             <div className={`h-10 w-px transition-colors duration-500 ease-out ${theme.divider}`} />
@@ -324,7 +324,7 @@ export default function HeaderV2() {
             </div>
             <div className="mt-6 flex items-center gap-4 border-b border-neutral-200 pb-6">
               <Image
-                src="/consorcio-servopa0.png"
+                src="/servopa-parceiro-autorizado.png"
                 alt="Consórcio Servopa"
                 width={100}
                 height={40}

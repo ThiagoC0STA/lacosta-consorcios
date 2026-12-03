@@ -16,7 +16,7 @@ const STATS = [
 const PARTNERS = [
   {
     name: "Servopa",
-    logo: "/consorcio-servopa0.png",
+    logo: "/servopa-parceiro-autorizado.png",
     badge: "Consultor autorizado",
     msg: "Olá! Vim pelo site e tenho interesse em consórcios da Servopa.",
     accent: "bg-red-500",
